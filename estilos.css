@@ -1,169 +1,224 @@
-body {
-    background-color: #B3E8F5;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #1e293b;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
     margin: 0;
-    padding: 30px;
+    padding: 0;
 }
 
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    background-attachment: fixed;
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    line-height: 1.6;
+}
+
+/* Contenedor principal tipo cristal (Glassmorphism) */
 .tarjeta {
-    background-color: #ffffff;
-    max-width: 750px;
-    margin: auto; 
-    padding: 35px;
-    border-radius: 20px; 
-    text-align: center; 
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-top: 4px solid #ec4899;
+    border-radius: 24px;
+    padding: 40px 35px;
+    max-width: 960px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    text-align: center;
+    animation: aparecer 0.6s ease-out;
 }
 
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Encabezados y jerarquía tipográfica */
 .subtitulo-escuela {
-    color: #64748b;
-    font-size: 13px;
-    margin: 10px 0 2px 0;
-}
-
-.escuela {
-    color: #6b1d3a;
-    font-size: 18px;
-    margin-top: 2px;
-}
-
-.datos-materia {
-    background-color: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
-    padding: 10px 15px;
-    font-size: 13px;
-    color: #475569;
-    line-height: 1.5;
-    margin-top: 12px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    font-weight: 600;
+    margin-bottom: 8px;
 }
 
 h1 {
-    color: #0f172a;
-    font-size: 32px;
-    margin-bottom: 10px;
+    font-size: 2.3rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #38bdf8, #c084fc, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 10px 0;
 }
 
-h2 {
-    color: #334155;
-    font-size: 20px;
+h2, .escuela {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 15px;
 }
 
+h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #f472b6;
+    margin: 22px 0 12px 0;
+}
+
+p {
+    font-size: 1rem;
+    color: #cbd5e1;
+    margin-bottom: 14px;
+}
+
+/* Textos largos (Introducción / Conclusión) bien alineados */
+.texto-intro p {
+    text-align: justify;
+    background: rgba(15, 23, 42, 0.4);
+    padding: 16px 20px;
+    border-radius: 12px;
+    border-left: 3px solid #c084fc;
+}
+
+/* Líneas divisorias con degradado */
 hr {
     border: none;
-    height: 2px;
-    background-color: #e2e8f0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
     margin: 25px 0;
 }
 
-.instruccion {
-    font-weight: bold;
-    color: #2563eb;
+/* Imágenes con bordes y sombra (Criterio 10 y 11) */
+img {
+    max-width: 100%;
+    border-radius: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
 }
 
-.img-emociones {
-    margin: 15px 0;
-    transition: transform 0.3s;
+img:hover {
+    transform: scale(1.02);
 }
 
-.img-emociones:hover {
-    transform: scale(1.08); 
+/* Tarjetas de equipos en el Índice */
+.tarjeta-equipo {
+    background: rgba(15, 23, 42, 0.75) !important;
+    border: 1px solid rgba(56, 189, 248, 0.3) !important;
+    color: #f8fafc !important;
 }
 
-.equipo {
-    background-color: #f1f5f9;
-    padding: 15px;
-    border-radius: 12px;
-    margin-top: 20px;
+.tarjeta-equipo:hover {
+    border-color: #f472b6 !important;
+    box-shadow: 0 10px 25px rgba(236, 72, 153, 0.25) !important;
 }
 
-.equipo p {
-    margin: 6px 0;
-    font-size: 14px;
-    font-weight: bold;
-    color: #475569;
+.tarjeta-equipo strong {
+    color: #38bdf8;
+    font-size: 1.1rem;
 }
 
-.boton {
-    display: inline-block;
-    background-color: #2563eb;
-    color: #ffffff;
+.tarjeta-equipo small {
+    color: #cbd5e1;
+}
+
+/* Tablas modernas (Criterio 12) */
+.tabla-emociones {
+    background-color: rgba(15, 23, 42, 0.85) !important;
+    color: #f1f5f9;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.tabla-emociones th {
+    background: linear-gradient(90deg, #2563eb, #9333ea) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.tabla-emociones td {
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    color: #e2e8f0;
+}
+
+.tabla-emociones tr:hover td {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Listas y enlaces */
+.lista-contenido {
+    background: rgba(15, 23, 42, 0.45);
+    padding: 18px 25px 18px 40px;
+    border-radius: 14px;
+    color: #e2e8f0;
+}
+
+.lista-contenido li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #38bdf8;
     text-decoration: none;
-    padding: 12px 30px;
-    border-radius: 25px;
-    font-weight: bold;
-    font-size: 16px;
-    transition: background-color 0.3s;
+    transition: color 0.2s ease;
 }
 
-.boton:hover {
-    background-color: #1d4ed8;
+a:hover {
+    color: #f472b6;
+    text-decoration: underline;
 }
 
-.texto-intro {
-    text-align: justify;
-    line-height: 1.7;
-    font-size: 15px;
-    color: #334155;
-}
-
-.caja-destacada {
-    background-color: #f1f5f9;
-    border-left: 4px solid #2563eb;
-    padding: 15px 20px;
-    border-radius: 10px;
-    margin: 20px 0;
-    text-align: left;
-    font-size: 14px;
-    color: #1e293b;
-}
-
+/* Botones de navegación tipo Pill */
 .botones-nav {
     display: flex;
-    justify-content: space-between;
-    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
     margin-top: 20px;
 }
 
-.formulario-emociones {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    gap: 10px;
-    margin: 20px 0;
-}
-
-.formulario-emociones label {
-    font-weight: bold;
-    font-size: 14px;
-    color: #1e293b;
-}
-
-.formulario-emociones input,
-.formulario-emociones select,
-.formulario-emociones textarea {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 14px;
-    box-sizing: border-box;
-    background-color: #f8fafc;
-}
-
-.formulario-emociones input:focus,
-.formulario-emociones select:focus,
-.formulario-emociones textarea:focus {
-    outline: none;
-    border-color: #2563eb;
-    background-color: #ffffff;
-}
-
-.formulario-emociones button {
+.boton, button, input[type="submit"] {
+    display: inline-block;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 12px 24px;
+    border-radius: 50px;
     border: none;
+    text-decoration: none !important;
     cursor: pointer;
-    font-size: 15px;
-    margin-top: 8px;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.boton:hover, button:hover, input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(236, 72, 153, 0.6);
+}
+
+/* Campos del Formulario */
+input[type="text"], input[type="email"], select, textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 16px 0;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(15, 23, 42, 0.75);
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
 }
