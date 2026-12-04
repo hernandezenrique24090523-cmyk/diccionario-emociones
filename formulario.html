@@ -1,0 +1,73 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="tarjeta">
+        <p class="subtitulo-escuela">CETis No. 54 "Guadalupe Victoria" | 5° A Programación</p>
+        <h2 class="escuela">Proyecto Transversal: Las emociones, características y sensaciones</h2>
+
+        <hr>
+
+        <h1>REGISTRO Y COMENTARIOS</h1>
+        <h2>Buzón de visitantes del Diccionario de las Emociones</h2>
+
+        <form action="https://formspree.io/f/xrpkzanw" method="POST" class="formulario-emociones">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+            <label for="grupo">grado y grupo:</label>
+            <input type="text" id="grupo" name="grupo" placeholder="Ej. 5° A Programación">
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+
+            <label for="emocion">¿Con qué emoción te identificaste más?</label>
+            <select id="emocion" name="emocion">
+                <option value="">Selecciona una emoción...</option>
+                <option value="1. Enojo">1. Enojo</option>
+                <option value="2. Sorpresa">2. Sorpresa</option>
+                <option value="3. Tristeza">3. Tristeza</option>
+                <option value="4. Miedo">4. Miedo</option>
+                <option value="5. Alegría">5. Alegría</option>
+                <option value="6. Ansiedad">6. Ansiedad</option>
+                <option value="7. Melancolía">7. Melancolía</option>
+                <option value="8. Confianza">8. Confianza</option>
+                <option value="9. Celos">9. Celos</option>
+                <option value="10. Culpa">10. Culpa</option>
+                <option value="11. Vergüenza">11. Vergüenza</option>
+                <option value="12. Frustración">12. Frustración</option>
+                <option value="13. Ira">13. Ira</option>
+                <option value="14. Euforia">14. Euforia</option>
+                <option value="15. Indiferencia">15. Indiferencia</option>
+                <option value="16. Asco">16. Asco</option>
+                <option value="17. Aburrimiento">17. Aburrimiento</option>
+                <option value="18. Curiosidad">18. Curiosidad</option>
+                <option value="19. Hostilidad">19. Hostilidad</option>
+                <option value="20. Compasión">20. Compasión</option>
+                <option value="21. Empatía">21. Empatía</option>
+                <option value="22. Asombro">22. Asombro</option>
+                <option value="23. Gratitud">23. Gratitud</option>
+                <option value="24. Orgullo">24. Orgullo</option>
+            </select>
+
+            <label for="comentario">Comentario o reflexión sobre el proyecto:</label>
+            <textarea id="comentario" name="comentario" rows="4" placeholder="Escribe aquí tu opinión o experiencia" ></textarea>
+
+            <button type="submit" class="boton">Enviar registro</button>
+        </form>
+
+        <hr>
+
+        <div class="botones-nav">
+            <a href="referencias.html" class="boton"> Referencias</a>
+            <a href="indice.html" class="boton">Índice</a>
+            <a href="index.html" class="boton">Portada </a>
+        </div>
+    </div>
+
+</body>
+</html>
