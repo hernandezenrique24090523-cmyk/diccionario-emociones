@@ -4,7 +4,6 @@
     padding: 0;
 }
 
-
 :root {
     --banner-grad: linear-gradient(135deg, #075985 0%, #0369a1 50%, #0284c7 100%);
     --fondo-grad: linear-gradient(180deg, #bae6fd 0%, #e0f2fe 28%, #f8fafc 100%);
@@ -12,7 +11,6 @@
     --color-oscuro: #0c4a6e;
     --fondo-suave: #f0f9ff;
 }
-
 
 body.tema-portada {
     --banner-grad: linear-gradient(135deg, #075985 0%, #0284c7 100%);
@@ -60,10 +58,9 @@ body {
     background-attachment: fixed;
     color: #334155;
     min-height: 100vh;
-    padding-bottom: 45px;
+    padding: 25px 0 45px 0;
     line-height: 1.65;
 }
-
 
 .cabecera-superior {
     background: var(--banner-grad);
@@ -71,6 +68,7 @@ body {
     text-align: center;
     padding: 32px 20px 28px 20px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-top: -25px;
 }
 
 .pildora-superior {
@@ -90,7 +88,6 @@ body {
     color: #ffffff;
     margin: 8px 0;
 }
-
 
 .barra-nav-top {
     background-color: #111827;
@@ -113,12 +110,12 @@ body {
     transition: background 0.2s ease, color 0.2s ease;
 }
 
-.barra-nav-top a:hover, .barra-nav-top a.activo {
+.barra-nav-top a:hover,
+.barra-nav-top a.activo {
     background-color: var(--color-acento);
     color: #ffffff;
     text-decoration: none;
 }
-
 
 .tarjeta {
     background: #ffffff;
@@ -129,7 +126,7 @@ body {
     width: 92%;
     margin: 24px auto;
     box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
-    text-align: left;
+    text-align: center;
     animation: aparecer 0.5s ease-out;
 }
 
@@ -138,8 +135,26 @@ body {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Títulos con barra vertical de color a la izquierda */
-h2, .escuela {
+.subtitulo-escuela {
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--color-acento);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.1rem;
+    font-weight: bold;
+    color: var(--color-oscuro);
+    margin: 12px 0 16px 0;
+}
+
+h2,
+.escuela {
+    display: inline-block;
     font-size: 1.45rem;
     font-weight: bold;
     color: var(--color-oscuro);
@@ -152,7 +167,7 @@ h3 {
     font-size: 1.15rem;
     font-weight: bold;
     color: var(--color-oscuro);
-    margin: 20px 0 10px 0;
+    margin: 22px 0 10px 0;
 }
 
 p {
@@ -161,13 +176,13 @@ p {
     margin-bottom: 14px;
 }
 
-
 .fila-dos-columnas {
     display: flex;
     flex-wrap: wrap;
     gap: 28px;
     align-items: center;
     margin: 15px 0;
+    text-align: left;
 }
 
 .col-texto {
@@ -191,12 +206,12 @@ p {
     margin-bottom: 0;
 }
 
-
 .grid-cuatro-tarjetas {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 14px;
     margin-top: 18px;
+    text-align: left;
 }
 
 .mini-tarjeta {
@@ -220,34 +235,4 @@ p {
     margin-bottom: 6px;
 }
 
-.mini-tarjeta p {
-    font-size: 0.88rem;
-    margin-bottom: 0;
-    line-height: 1.5;
-}
-
-
-.texto-intro p {
-    text-align: justify;
-    background: #f8fafc;
-    padding: 15px 18px;
-    border-radius: 10px;
-    border-left: 4px solid var(--color-acento);
-    color: #334155;
-}
-
-hr {
-    border: none;
-    height: 1px;
-    background: #e2e8f0;
-    margin: 24px 0;
-}
-
-img {
-    max-width: 100%;
-    border-radius: 10px;
-    border: 1px solid #cbd5e1;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
-
+.
