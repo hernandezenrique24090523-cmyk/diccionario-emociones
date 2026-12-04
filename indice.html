@@ -1,109 +1,108 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Índice</title>
+    <title>Índice de Emociones | Diccionario de las Emociones</title>
     <link rel="stylesheet" href="estilos.css">
-    <style>
-        .grid-tarjetas {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 16px;
-            margin: 15px 0;
-        }
-        .tarjeta-equipo {
-            display: block;
-            width: 240px;
-            padding: 12px;
-            border: 1px solid rgba(0, 0, 0, 0.15);
-            border-radius: 12px;
-            background-color: rgba(255, 255, 255, 0.85);
-            text-decoration: none;
-            color: inherit;
-            text-align: center;
-            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .tarjeta-equipo:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
-        }
-        .tarjeta-equipo img {
-            width: 100%;
-            height: 130px;
-            object-fit: cover;
-            border-radius: 8px;
-            margin-bottom: 10px;
-        }
-        .tarjeta-equipo strong {
-            display: block;
-            font-size: 1.05em;
-            margin-bottom: 4px;
-        }
-        .tarjeta-equipo small {
-            display: block;
-            font-size: 0.88em;
-            line-height: 1.35;
-        }
-    </style>
 </head>
-<body>
+<body class="tema-indice">
 
-    <div class="tarjeta tarjeta-indice">
-        <p class="subtitulo-escuela">CETis No. 54 "Guadalupe Victoria"  5° A Programación</p>
-        <h2 class="escuela">Proyecto Transversal: Las emociones, características y sensaciones</h2>
+    <header class="cabecera-superior">
+        <div class="pildora-superior">CETIS NO. 54 "GUADALUPE VICTORIA" • ESPECIALIDAD: PROGRAMACIÓN • GRUPO: 5° A</div>
+        <h1>Diccionario de las Emociones (Tomos I y II)</h1>
+        <div class="pildora-superior">Equipo 3 • Índice General y Directorio de Equipos 5° A</div>
+    </header>
+
+    <nav class="barra-nav-top">
+        <a href="index.html">Inicio</a>
+        <a href="introduccion.html">Introducción</a>
+        <a href="indice.html" class="activo">Índice de Emociones</a>
+        <a href="conclusion.html">Conclusión y Referencias</a>
+        <a href="formulario.html">Formulario</a>
+        <a href="AQUI_LINK_DE_TU_BLOG" target="_blank">Blog</a>
+    </nav>
+
+    <div class="tarjeta">
+        <p class="subtitulo-escuela">CETIS NO. 54 "GUADALUPE VICTORIA" | 5° A PROGRAMACIÓN</p>
+        <h1>ÍNDICE GENERAL</h1>
+        <h2>Directorio de Equipos y Emociones (5° A)</h2>
+        <p>Selecciona cualquier tarjeta para visitar el proyecto web correspondiente de cada equipo:</p>
 
         <hr>
 
-        <h3>Tomo I</h3>
-        <div class="grid-tarjetas">
-          <a href="https://marquezyeshua24091222-source.github.io/proyecto-equipo6/" target="_blank" class="tarjeta-equipo">
-    <img src="equipo6.png" alt="Portada Equipo 6">
-    <strong>Equipo 6</strong>
-    <small>1. Enojo, 2. Sorpresa, 3. Tristeza y 4. Miedo</small>
-</a>
+        <div class="grid-equipos">
+            <a href="introduccion.html" class="tarjeta-equipo">
+                <img src="equipo3.png" alt="Equipo 3">
+                <strong>Equipo 3 (Nosotros)</strong>
+                <small>Introducción Tomo I y II</small>
+            </a>
+
+            <a href="https://marquezyeshua24091222-source.github.io/proyecto-equipo6/" target="_blank" class="tarjeta-equipo">
+                <img src="equipo6.jpg" alt="Equipo 6">
+                <strong>Equipo 6</strong>
+                <small>Enojo, Sorpresa, Tristeza, Miedo</small>
+            </a>
 
             <a href="#" class="tarjeta-equipo">
-                <img src="cap" alt="Portada Equipo 1">
+                <img src="emociones.png" alt="Equipo 1">
                 <strong>Equipo 1</strong>
-                <small>5. Alegría, 6. Ansiedad, 7. Melancolía y 8. Confianza</small>
+                <small>Emociones Tomo I</small>
             </a>
 
             <a href="#" class="tarjeta-equipo">
-                <img src="cap" alt="Portada Equipo 8">
-                <strong>Equipo 8</strong>
-                <small>9. Celos, 10. Culpa, 11. Vergüenza y 12. Frustración</small>
+                <img src="emociones.png" alt="Equipo 2">
+                <strong>Equipo 2</strong>
+                <small>Emociones Tomo I</small>
             </a>
-        </div>
 
-        <hr>
-
-        <h3>Tomo II</h3>
-        <div class="grid-tarjetas">
             <a href="#" class="tarjeta-equipo">
-                <img src="cap" alt="Portada Equipo 4">
+                <img src="emociones.png" alt="Equipo 4">
                 <strong>Equipo 4</strong>
-                <small>13. Ira, 14. Euforia, 15. Indiferencia y 16. Asco</small>
+                <small>Emociones Tomo I</small>
             </a>
 
             <a href="#" class="tarjeta-equipo">
-                <img src="cap" alt="Portada Equipo 5">
+                <img src="emociones.png" alt="Equipo 5">
                 <strong>Equipo 5</strong>
-                <small>17. Aburrimiento, 18. Curiosidad, 19. Hostilidad y 20. Compasión</small>
+                <small>Emociones Tomo I</small>
             </a>
 
             <a href="#" class="tarjeta-equipo">
-                <img src="cap" alt="Portada Equipo 7">
+                <img src="emociones.png" alt="Equipo 7">
                 <strong>Equipo 7</strong>
-                <small>21. Empatía, 22. Asombro, 23. Gratitud y 24. Orgullo</small>
+                <small>Emociones Tomo II</small>
+            </a>
+
+            <a href="#" class="tarjeta-equipo">
+                <img src="emociones.png" alt="Equipo 8">
+                <strong>Equipo 8</strong>
+                <small>Emociones Tomo II</small>
+            </a>
+
+            <a href="#" class="tarjeta-equipo">
+                <img src="emociones.png" alt="Equipo 9">
+                <strong>Equipo 9</strong>
+                <small>Emociones Tomo II</small>
+            </a>
+
+            <a href="#" class="tarjeta-equipo">
+                <img src="emociones.png" alt="Equipo 10">
+                <strong>Equipo 10</strong>
+                <small>Emociones Tomo II</small>
             </a>
         </div>
 
         <hr>
+
+        <h2>Clasificación de las Emociones en la Obra</h2>
+        <ul class="lista-contenido">
+            <li><strong>Emociones Primarias:</strong> Alegría, tristeza, miedo, enojo y sorpresa.</li>
+            <li><strong>Emociones Sociales y Complejas:</strong> Empatía, gratitud, vergüenza, orgullo y amor.</li>
+            <li><strong>Estados Afectivos de Alerta:</strong> Ansiedad, estrés, angustia y frustración.</li>
+        </ul>
 
         <div class="botones-nav">
+            <a href="index.html" class="boton">Volver a Portada</a>
             <a href="introduccion.html" class="boton">Introducción</a>
-            <a href="index.html" class="boton">Portada</a>
             <a href="conclusion.html" class="boton">Conclusión</a>
             <a href="formulario.html" class="boton">Formulario</a>
         </div>
